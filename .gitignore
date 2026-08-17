@@ -1,0 +1,12 @@
+# Секреты
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# База данных и экспортированные файлы
+tasks.db
+tasks_export.csv
