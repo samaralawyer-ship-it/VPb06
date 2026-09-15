@@ -33,7 +33,7 @@ README — файл с описанием функционала:
 
 Создаём .env файл для хранения API-токена телеграм-бота
 t.me/samaralawyer_learn_bot
-8815082012:AAHdCBM82O3XMm7WEdu40ABgblZc6_OGB_U
+
 
 
 Подгружаем токен из .env в config
